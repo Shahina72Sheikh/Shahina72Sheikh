@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently working on **Python with Generative AI Internship Project**
 
-- 🌱 I’m currently learning **JavaScript,React.js**
+- 🌱 I’m currently learning **AI**
 
 - 🤝 I’m looking for help with **Node.js (Backend Development)**
 
