@@ -15,7 +15,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Shahina72Sheikh](https://github.com/Shahina72Sheikh)
 
-- 💬 Ask me about **HTML, CSS, Python, SQL**
+- 💬 Ask me about **HTML, CSS, JavaScript, React.js, Python, Django, REST API, SQL, Prompt Engineering**
 
 - 📫 How to reach me **shahina.sheikh.72651@gmail.com**
 
